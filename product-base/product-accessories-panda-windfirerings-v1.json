@@ -1,0 +1,12 @@
+{
+    "uuid": "n-accessories-panda-windfirerings-v1",
+    "name": "Panda Wind-Fire Rings",
+    "description": {
+        "en-us": "This product is an all-metal hollowed-out filament spool designed for high-performance materials. It features high-temperature resistance, a detachable structure, a stylish appearance, and retained NFC recognition functionality. It also supports an optional low-resistance version for TPU printing.",
+        "zh-cn": "该产品是专为高性能耗材设计的全金属镂空料盘，其具有耐高温、可拆卸、酷炫外观及保留NFC识别等功能，同时支持选配低阻力版本打印TPU。"
+    },
+    "redirectUrl": {
+        "en-us": "https://neo.bttwiki.com/en/docs/panda-series/module/panda-insta-dry-spool/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/panda-series/module/panda-insta-dry-spool/"
+    }
+}
