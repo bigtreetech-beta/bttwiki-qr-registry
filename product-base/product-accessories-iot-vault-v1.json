@@ -1,0 +1,12 @@
+{
+    "uuid": "n-accessories-iot-vault-v1",
+    "name": "BIQU Vault",
+    "description": {
+        "en-us": "BIQU Vault is a modular filament storage and management system designed for multi-spool users, print studios, and print farms. It combines filament identification, slot-level weighing, LED location indicators, and inventory tracking in an expandable rack system. Planned touchscreen and BIQU App integration will enable centralized management of filament locations, remaining quantities, and status, reducing search time, inventory checks, picking errors, and duplicate purchases.",
+        "zh-cn": "BIQU Vault 是面向多卷耗材用户、打印工作室及打印农场的模块化耗材存储管理系统。集耗材识别、仓位称重、灯光定位与库存管理于一体，支持主副架扩展，并计划通过触控屏及 BIQU App 集中管理耗材位置、余量与状态，减少找料、盘点、错拿及重复采购。"
+    },
+    "redirectUrl": {
+        "en-us": "https://neo.bttwiki.com/en/docs/filament-docs/filament-management/biqu-vault/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/filament-docs/filament-management/biqu-vault/"
+    }
+}
