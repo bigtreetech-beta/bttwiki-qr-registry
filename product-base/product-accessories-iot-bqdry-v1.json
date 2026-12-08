@@ -6,7 +6,7 @@
         "zh-cn": "一款用于给AMS一代增加烘干功能的改装套件，可以Web UI操作也可以实体按键快捷启动，支持APP  IOT"
     },
     "redirectUrl": {
-        "en-us": "https://neo.bttwiki.com/en/docs/more-series/bqdry-module/bqdry-mini/",
-        "zh-cn": "https://neo.bttwiki.com/zh/docs/more-series/bqdry-module/bqdry-mini/"
+        "en-us": "https://neo.bttwiki.com/en/docs/filament-docs/filament-drying/bqdry-mini/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/filament-docs/filament-drying/bqdry-mini/"
     }
 }
