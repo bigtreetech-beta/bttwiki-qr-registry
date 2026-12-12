@@ -169,7 +169,10 @@
 
         // ====== uuid -> product json filename ======
         // n-xxx  => product-xxx.json
-        const productId = uuid.replace(/^n-/, "product-");
+        // Keep the AMS Guard UUID and its legacy JSON path compatible.
+        const productId = uuid === "n-hardware-panda-amsguard-v1"
+            ? "product-hardware-amsguard-v1"
+            : uuid.replace(/^n-/, "product-");
         const productFilePath = `product-base/${productId}.json`;
 
         // ====== i18n ======
