@@ -1,3 +1,9 @@
 {
-    "open_product_page": "在 Bigtreetech Wiki 中打开"
+    "open_product_page": "查看产品文档",
+    "unknown_product": "未能识别此产品。请在 Wiki 中搜索产品名称或型号。",
+    "unavailable": "暂时无法直接打开此产品的文档。您可以搜索 Wiki 或联系技术支持。",
+    "other_language": "暂时无法打开中文文档，您可以先查看英文版。",
+    "open_other_language": "查看英文文档",
+    "search": "搜索 Wiki",
+    "support": "联系技术支持"
 }

@@ -1,3 +1,9 @@
 {
-    "open_product_page": "Open in Bigtreetech Wiki"
+    "open_product_page": "View product guide",
+    "unknown_product": "We couldn't identify this product. Search the Wiki by product name or model.",
+    "unavailable": "We couldn't open the guide for this product. Try searching the Wiki or contact support.",
+    "other_language": "The English guide is currently unavailable. You can view the Simplified Chinese version instead.",
+    "open_other_language": "View in Simplified Chinese",
+    "search": "Search the Wiki",
+    "support": "Contact support"
 }

@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer">
     <title>Bigtreetech Wiki</title>
     <style>
         /* ----------- css color ----------- */
@@ -12,7 +13,6 @@
             --color-text-light: #e4e4e4;
             --color-text-muted: #cfcfcf;
             --color-primary: #4b6cff;
-            --color-error: #ff6b6b;
             --shadow-card: 0 8px 25px rgba(0,0,0,0.5);
             --shadow-btn: 0 4px 12px rgba(75,108,255,0.25);
             --shadow-btn-hover: 0 6px 18px rgba(75,108,255,0.35);
@@ -25,7 +25,7 @@
             font-family: "HarmonyOS Sans", sans-serif;
             background: var(--color-bg-dark);
             color: var(--color-text-light);
-            height: 100%;
+            min-height: 100vh;
             width: 100%;
             display: flex;
             justify-content: center;
@@ -108,12 +108,19 @@
             box-shadow: var(--shadow-btn-hover);
         }
 
-        /* ----------- error ----------- */
-        .error-text {
-            color: var(--color-error);
-            font-size: 1.1rem;
+        button.btn-link {
+            cursor: pointer;
+            border: 0;
+        }
+
+        .support-link {
+            color: var(--color-text-muted);
+            margin-top: 18px;
+        }
+
+        .status {
             text-align: center;
-            margin-top: 20px;
+            color: var(--color-text-muted);
         }
 
         /* ----------- for 768px ----------- */
@@ -154,78 +161,135 @@
     </style>
 </head>
 <body>
+    <main id="product" aria-live="polite">
+        <noscript>
+            <div class="product-card">
+                <p>无法自动打开产品文档。请在下方选择语言，按产品型号查找文档。</p>
+                <p lang="en">We couldn't open the product guide automatically. Choose a language below to find your guide by product model.</p>
+                <a class="btn-link" href="https://neo.bttwiki.com/zh/">中文 Wiki</a>
+                <a class="support-link" href="https://neo.bttwiki.com/en/" lang="en">English Wiki</a>
+            </div>
+        </noscript>
+    </main>
 
-    <div id="product"></div>             
+    <template id="card">
+        <div class="product-card">
+            <img src="logo.svg" class="logo" alt="">
+            <h2>BIGTREETECH Wiki</h2>
+        </div>
+    </template>
 
     <script>
-        const urlParams = new URLSearchParams(window.location.search);
-        const uuid = urlParams.get("uuid");
-        const div = document.getElementById("product");
+        const params = new URLSearchParams(window.location.search);
+        const uuid = params.get("uuid");
+        const preview = params.get("preview") === "1";
+        const chinese = /^zh(-|$)/i.test(navigator.language);
+        const language = chinese ? "zh-cn" : "en-us";
+        const otherLanguage = chinese ? "en-us" : "zh-cn";
+        document.documentElement.lang = chinese ? "zh-CN" : "en";
 
-        if (!uuid) {
-            div.innerHTML = `<p class="error-text">missing uuid parameter</p>`;
-            throw new Error("Missing uuid");
+        const main = document.getElementById("product");
+        const card = document.getElementById("card").content.firstElementChild;
+
+        function wikiUrl(value) {
+            if (!value || typeof value !== "string") return null;
+            try {
+                const url = new URL(value);
+                if (url.protocol !== "https:" || url.username || url.password) return null;
+                if (url.host === "global.bttwiki.com" || url.host === "neo.bttwiki.com") {
+                    return url.href;
+                }
+            } catch {
+                // Invalid or missing destinations use the product card.
+            }
+            return null;
         }
 
-        // ====== uuid -> product json filename ======
-        // n-xxx  => product-xxx.json
-        // Keep the AMS Guard UUID and its legacy JSON path compatible.
-        const productId = uuid === "n-hardware-panda-amsguard-v1"
-            ? "product-hardware-amsguard-v1"
-            : uuid.replace(/^n-/, "product-");
-        const productFilePath = `product-base/${productId}.json`;
+        async function loadJson(path, cache = "default") {
+            const controller = new AbortController();
+            const timeout = setTimeout(() => controller.abort(), 10000);
+            try {
+                const response = await fetch(path, { signal: controller.signal, cache });
+                if (response.status === 404) return null;
+                if (!response.ok) throw new Error("Request failed");
+                return await response.json();
+            } finally {
+                clearTimeout(timeout);
+            }
+        }
 
-        // ====== i18n ======
-        const browserLang = navigator.language.toLowerCase();
-        const langMap = {
-            "zh-cn": "zh-cn",
-            "zh": "zh-cn",
-            "en": "en-us",
-            "en-us": "en-us"
-        };
-        const currentLang = langMap[browserLang] || "en-us";
-        const i18nFilePath = `i18n/${currentLang}.json`;
+        function addElement(tag, className, text) {
+            const element = document.createElement(tag);
+            element.className = className;
+            element.textContent = text;
+            card.append(element);
+            return element;
+        }
 
-        let i18n_open_product_page_fallback = "Open in Bigtreetech Wiki";
-        let i18n_open_product_page = i18n_open_product_page_fallback;
+        async function showCard(product, target) {
+            // Revalidate the copy so a cached older language file cannot leave buttons blank.
+            const labels = await loadJson("i18n/" + language + ".json", "no-cache");
+            if (!labels?.search || !labels.support) throw new Error("Missing translations");
 
-        // ====== load i18n ======
-        fetch(i18nFilePath)
-            .then(res => res.ok ? res.json() : {})
-            .then(i18nTexts => {
-                i18n_open_product_page =
-                    i18nTexts.open_product_page || i18n_open_product_page_fallback;
+            if (product?.name) card.querySelector("h2").textContent = product.name;
+            if (preview) {
+                const description = product?.description?.[language]?.trim();
+                if (description) addElement("p", "product-desc", description);
+            }
 
-                // ====== load single product json ======
-                return fetch(productFilePath);
-            })
-            .then(res => {
-                if (!res.ok) {
-                    throw new Error(`Failed to load ${productFilePath}`);
-                }
-                return res.json();
-            })
-            .then(product => {
-                // fix missing data
-                const desc = product.description?.[currentLang] || "No description available...";
-                const url  = product.redirectUrl?.[currentLang] || "#";
-                const name = product.name || "Product";
+            const alternative = wikiUrl(product?.redirectUrl?.[otherLanguage]);
+            if (target) {
+                addElement("a", "btn-link", labels.open_product_page).href = target;
+            } else if (alternative) {
+                addElement("p", "product-desc", labels.other_language);
+                addElement("a", "btn-link", labels.open_other_language).href = alternative;
+            } else {
+                const search = new URL(chinese
+                    ? "https://neo.bttwiki.com/zh/search/"
+                    : "https://neo.bttwiki.com/en/search/");
+                if (product?.name) search.searchParams.set("q", product.name);
+                addElement("p", "product-desc", product ? labels.unavailable : labels.unknown_product);
+                addElement("a", "btn-link", labels.search).href = search.href;
+                addElement("a", "support-link", labels.support).href =
+                    "https://biqu3d.com/pages/submit-a-ticket";
+            }
+            main.replaceChildren(card);
+        }
 
-                div.innerHTML = `
-                    <div class="product-card">
-                        <img src="logo.svg" class="logo" alt="logo">
-                        <h2>${name}</h2>
-                        <p class="product-desc">${desc}</p>
-                        <a class="btn-link" href="${url}" target="_blank">
-                            ${i18n_open_product_page}
-                        </a>
-                    </div>
-                `;
-            })
-            .catch(error => {
-                div.innerHTML = `<p class="error-text">Error: ${error.message}</p>`;
-            });
+        async function openGuide() {
+            if (!uuid || !/^n-[a-z0-9]+(-[a-z0-9]+)*$/.test(uuid)) return showCard();
+
+            // The AMS Guard UUID and its historical JSON filename differ.
+            const productId = uuid === "n-hardware-panda-amsguard-v1"
+                ? "product-hardware-amsguard-v1"
+                : uuid.replace(/^n-/, "product-");
+            const product = await loadJson("product-base/" + productId + ".json");
+            if (!product || product.uuid !== uuid) return showCard();
+
+            const target = wikiUrl(product.redirectUrl?.[language]);
+            if (target && !preview) {
+                window.location.replace(target);
+                return;
+            }
+            return showCard(product, target);
+        }
+
+        const loading = setTimeout(() => {
+            const status = document.createElement("p");
+            status.className = "status";
+            status.textContent = chinese ? "正在加载文档…" : "Loading guide…";
+            main.append(status);
+        }, 400);
+
+        openGuide().catch(() => {
+            // Keep retry available even if translations cannot be loaded.
+            addElement("p", "product-desc", chinese
+                ? "暂时无法打开产品文档，请稍后重试。"
+                : "We couldn't open the product guide. Please try again shortly.");
+            addElement("button", "btn-link", chinese ? "重试" : "Retry")
+                .addEventListener("click", () => window.location.reload());
+            main.replaceChildren(card);
+        }).finally(() => clearTimeout(loading));
     </script>
-
 </body>
 </html>
