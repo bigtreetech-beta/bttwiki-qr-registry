@@ -49,7 +49,6 @@
             display: flex;
             flex-direction: column;
             align-items: center;
-            animation: fadeIn 0.4s ease;
             word-break: break-word;
         }
 
@@ -57,14 +56,17 @@
         .logo {
             width: 300px;
             max-width: 60%;
+            aspect-ratio: 10 / 3;
+            display: grid;
+            place-items: center;
+            color: #fff;
+            font-weight: 700;
+            letter-spacing: 0.06em;
             margin-bottom: 24px;
-            height: auto;
         }
 
-        /* ----------- Animation ----------- */
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(12px); }
-            to { opacity: 1; transform: translateY(0); }
+        .logo img {
+            width: 100%;
         }
 
         /* ----------- title h2 ----------- */
@@ -119,8 +121,39 @@
         }
 
         .status {
+            margin: 12px 0 0;
+            line-height: 1.5;
             text-align: center;
             color: var(--color-text-muted);
+        }
+
+        .loading::before {
+            content: "";
+            display: block;
+            width: 24px;
+            height: 24px;
+            margin: 0 auto 16px;
+            border: 3px solid #383e56;
+            border-top-color: #91a6ff;
+            border-radius: 50%;
+            animation: spin 0.85s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .loading::before { display: none; }
+        }
+
+        .manual-link {
+            margin-top: 8px;
+            padding: 12px;
+            line-height: 1.4;
+            text-align: center;
+            text-underline-offset: 4px;
+            color: #a9baff;
         }
 
         /* ----------- for 768px ----------- */
@@ -174,8 +207,8 @@
 
     <template id="card">
         <div class="product-card">
-            <img src="logo.svg" class="logo" alt="">
-            <h2>BIGTREETECH Wiki</h2>
+            <div class="logo" role="img" aria-label="BIGTREETECH">BIGTREETECH</div>
+            <h2></h2>
         </div>
     </template>
 
@@ -190,6 +223,19 @@
 
         const main = document.getElementById("product");
         const card = document.getElementById("card").content.firstElementChild;
+        const heading = card.querySelector("h2");
+        heading.textContent = chinese ? "产品文档" : "Product guide";
+        const statusText = addElement("p", "status loading", chinese
+            ? "正在识别产品型号…"
+            : "Identifying your product…");
+        main.replaceChildren(card);
+
+        // Keep the brand visible even on a slow connection.
+        const logo = new Image();
+        logo.alt = "";
+        logo.fetchPriority = "low";
+        logo.onload = () => card.querySelector(".logo").replaceChildren(logo);
+        logo.src = "logo.svg";
 
         function wikiUrl(value) {
             if (!value || typeof value !== "string") return null;
@@ -231,7 +277,7 @@
             const labels = await loadJson("i18n/" + language + ".json", "no-cache");
             if (!labels?.search || !labels.support) throw new Error("Missing translations");
 
-            if (product?.name) card.querySelector("h2").textContent = product.name;
+            statusText.remove();
             if (preview) {
                 const description = product?.description?.[language]?.trim();
                 if (description) addElement("p", "product-desc", description);
@@ -253,7 +299,22 @@
                 addElement("a", "support-link", labels.support).href =
                     "https://biqu3d.com/pages/submit-a-ticket";
             }
-            main.replaceChildren(card);
+        }
+
+        function openTarget(target) {
+            statusText.textContent = chinese
+                ? "正在打开官方产品文档…"
+                : "Opening the official product guide…";
+            // Keep a usable link even if the browser silently ignores the navigation.
+            addElement("a", "manual-link", chinese ? "手动打开文档" : "Open guide manually").href = target;
+            try {
+                window.location.replace(target);
+            } catch {
+                statusText.classList.remove("loading");
+                statusText.textContent = chinese
+                    ? "未能自动打开产品文档。"
+                    : "We couldn't open the guide automatically.";
+            }
         }
 
         async function openGuide() {
@@ -266,30 +327,21 @@
             const product = await loadJson("product-base/" + productId + ".json");
             if (!product || product.uuid !== uuid) return showCard();
 
+            if (product.name) heading.textContent = product.name;
             const target = wikiUrl(product.redirectUrl?.[language]);
-            if (target && !preview) {
-                window.location.replace(target);
-                return;
-            }
+            if (target && !preview) return openTarget(target);
             return showCard(product, target);
         }
 
-        const loading = setTimeout(() => {
-            const status = document.createElement("p");
-            status.className = "status";
-            status.textContent = chinese ? "正在加载文档…" : "Loading guide…";
-            main.append(status);
-        }, 400);
-
         openGuide().catch(() => {
             // Keep retry available even if translations cannot be loaded.
+            statusText.remove();
             addElement("p", "product-desc", chinese
                 ? "暂时无法打开产品文档，请稍后重试。"
                 : "We couldn't open the product guide. Please try again shortly.");
             addElement("button", "btn-link", chinese ? "重试" : "Retry")
                 .addEventListener("click", () => window.location.reload());
-            main.replaceChildren(card);
-        }).finally(() => clearTimeout(loading));
+        });
     </script>
 </body>
 </html>
