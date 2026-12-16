@@ -1,12 +1,12 @@
 {
     "uuid": "n-accessories-panda-lux-v1",
-    "name": "Panda Lux",
+    "name": "Panda Lux P1 / X1",
     "description": {
         "en-us": "",
         "zh-cn": ""
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/Panda%20Lux.html",
-        "zh-cn": "https://global.bttwiki.com/zh/Panda%20Lux.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/panda-series/module/panda-lux/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/panda-series/module/panda-lux/"
     }
 }

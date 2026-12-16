@@ -6,7 +6,7 @@
         "zh-cn": "BIGTREETECH Panda Branch V1.0 是专为 X1/P1/A1 系列打印机设计的电源扩展板。它有四个 5V 输出，可为 Panda Touch、USB 风扇和 USB 灯条等设备供电。此外，它还包括用于为 AMS/AMS Lite 供电的 MX3.0 2x2 引脚接口。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/PandaBranch.html",
-        "zh-cn": "https://global.bttwiki.com/zh/PandaBranch.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/panda-series/module/panda-branch/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/panda-series/module/panda-branch/"
     }
 }
