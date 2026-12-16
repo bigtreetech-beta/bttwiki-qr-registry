@@ -2,11 +2,11 @@
     "uuid": "n-driver-ez-5150pro-v1",
     "name": "EZ5160 Pro",
     "description": {
-        "en-us": "TMC5160 is a high-power stepper motor drive control chip, with an external MOSFET, its maximum voltage can reach 48V, thus the supported stepper motor range is wider, and the adaptability is higher.",
-        "zh-cn": "TMC5160是一款高功率步进电机驱动控制芯片，通过外接MOSFET，其最大电压可达48V，因此支持的步进电机范围更广，适应性更高。"
+        "en-us": "The EZ5160 Pro V1.0 fits an EZ driver socket and supports SPI configuration with an 8–48 V DC motor supply.",
+        "zh-cn": "EZ5160 Pro V1.0 适用于 EZ 驱动插座，支持 SPI 配置，电机供电电压为 8–48 V DC。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/EZ5160%20Pro.html",
-        "zh-cn": "https://global.bttwiki.com/zh/EZ5160%20Pro.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/accessories-docs/ez-series/ez-5160/ez-5160-intro/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/accessories-docs/ez-series/ez-5160/ez-5160-intro/"
     }
 }
