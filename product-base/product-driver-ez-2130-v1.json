@@ -2,11 +2,11 @@
     "uuid": "n-driver-ez-2130-v1",
     "name": "EZ2130",
     "description": {
-        "en-us": "TMC 2130 is a high-performance two-phase stepper motor driver chip with a standard SPI interface and a simple step/dir interface. Very low noise, high load driver does not lose step.",
-        "zh-cn": "TMC 2130是一款高性能两相步进电机驱动芯片，配备标准SPI接口和简易步进/方向接口。该芯片噪声极低，高负载驱动器不会丢步。"
+        "en-us": "The EZ2130 V1.0 stepper motor driver uses a TMC2130 chip. Set motor current and microstepping over SPI.",
+        "zh-cn": "EZ2130 V1.0 步进电机驱动模块采用 TMC2130 芯片。可通过 SPI 设置电机电流和细分。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/EZ2130.html",
-        "zh-cn": "https://global.bttwiki.com/zh/EZ2130.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/accessories-docs/ez-series/ez-2130/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/accessories-docs/ez-series/ez-2130/"
     }
 }

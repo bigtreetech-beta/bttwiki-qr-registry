@@ -2,11 +2,11 @@
     "uuid": "n-driver-ez-2209-v1",
     "name": "EZ2209",
     "description": {
-        "en-us": "TMC2209 is an ultra-silent motor driver IC for two-phase stepper motors. Its continuous drive current is 2A and peak current is 2.8A. ",
-        "zh-cn": "TMC2209是一款适用于两相步进电机的超静音电机驱动IC。其持续驱动电流为2A，峰值电流为2.8A。"
+        "en-us": "The EZ2209 V1.0 stepper motor driver uses a TMC2209 chip. Set motor current and microstepping over single-wire UART.",
+        "zh-cn": "EZ2209 V1.0 步进电机驱动模块采用 TMC2209 芯片。可通过单线 UART 设置电机电流和细分。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/EZ2209.html",
-        "zh-cn": "https://global.bttwiki.com/zh/EZ2209.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/accessories-docs/ez-series/ez-2209/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/accessories-docs/ez-series/ez-2209/"
     }
 }

@@ -2,11 +2,11 @@
     "uuid": "n-driver-ez-2225-v1",
     "name": "EZ2225",
     "description": {
-        "en-us": "The TMC 2225 are ultra-silent motor driver ICs for two-phase stepper motors.",
-        "zh-cn": "TMC 2225系列是专为两相步进电机设计的超静音电机驱动器集成电路。"
+        "en-us": "The EZ2225 V1.0 stepper motor driver uses a TMC2225 chip. In Klipper and Marlin, use the TMC2208 settings for UART communication.",
+        "zh-cn": "EZ2225 V1.0 步进电机驱动模块采用 TMC2225 芯片。在 Klipper 和 Marlin 中，请使用 TMC2208 的 UART 配置。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/EZ2225.html",
-        "zh-cn": "https://global.bttwiki.com/zh/EZ2225.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/accessories-docs/ez-series/ez-2225/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/accessories-docs/ez-series/ez-2225/"
     }
 }
