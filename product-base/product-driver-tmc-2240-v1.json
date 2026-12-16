@@ -6,7 +6,7 @@
         "zh-cn": "TMC2240是一款智能型高性能步进电机驱动IC，配备串行通信接口（SPI、UART）及全面的诊断功能。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/TMC2240.html",
+        "en-us": "https://neo.bttwiki.com/en/docs/accessories-docs/tmc-driver/tmc-2240/",
         "zh-cn": "https://neo.bttwiki.com/zh/docs/accessories-docs/tmc-driver/tmc-2240/"
     }
 }
