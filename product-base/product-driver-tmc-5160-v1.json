@@ -2,8 +2,8 @@
     "uuid": "n-driver-tmc-5160-v1",
     "name": "TMC5160",
     "description": {
-        "en-us": "TMC5160 is a high-power stepper motor driving control chip, which has externally expanded power MOSFET, the maximum current can reach 20A, low heat when working.",
-        "zh-cn": "TMC5160是一款高功率步进电机驱动控制芯片，其外部扩展了功率MOSFET，最大电流可达20A，工作时发热量低。"
+        "en-us": "The TMC5160 V1.0 stepper motor driver supports SPI configuration. With the factory sense resistors, it is rated for 3.1 A RMS and 4.4 A peak.",
+        "zh-cn": "TMC5160 V1.0 步进电机驱动模块支持 SPI 配置。使用出厂采样电阻时，驱动电流有效值为 3.1 A，峰值为 4.4 A。"
     },
     "redirectUrl": {
         "en-us": "https://neo.bttwiki.com/en/docs/accessories-docs/tmc-driver/tmc-5160/",

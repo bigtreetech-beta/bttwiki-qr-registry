@@ -2,8 +2,8 @@
     "uuid": "n-driver-tmc-2209-v1",
     "name": "TMC2209",
     "description": {
-        "en-us": "TMC2209 is an ultra-silent motor driver IC for two-phase stepper motors. Its continuous drive current is 2A and peak current is 2.8A. ",
-        "zh-cn": "TMC2209是一款适用于两相步进电机的超静音电机驱动IC。其持续驱动电流为2A，峰值电流为2.8A。"
+        "en-us": "The TMC2209 is a low-noise stepper motor driver. Check the module version. V1.2 is rated for 2 A RMS and 2.8 A peak. V1.3 is rated for 2 A peak.",
+        "zh-cn": "TMC2209 是一款低噪声步进电机驱动模块。请先核对模块版本。V1.2 的驱动电流有效值为 2 A，峰值为 2.8 A。V1.3 的峰值电流为 2 A。"
     },
     "redirectUrl": {
         "en-us": "https://neo.bttwiki.com/en/docs/accessories-docs/tmc-driver/tmc-2209/",
