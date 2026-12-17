@@ -2,11 +2,11 @@
     "uuid": "n-sensor-module-eddy-v1",
     "name": "Eddy",
     "description": {
-        "en-us": "",
-        "zh-cn": ""
+        "en-us": "Installation, Klipper setup and calibration for Eddy, Eddy Coil and Eddy Duo.",
+        "zh-cn": "Eddy、Eddy Coil 和 Eddy Duo 的安装、Klipper 配置与校准指南。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/Eddy.html",
-        "zh-cn": "https://global.bttwiki.com/zh/Eddy.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/accessories-docs/sensor/eddy/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/accessories-docs/sensor/eddy/"
     }
 }
