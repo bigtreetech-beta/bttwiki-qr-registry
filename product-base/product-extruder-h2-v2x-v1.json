@@ -2,11 +2,11 @@
     "uuid": "n-extruder-h2-v2x-v1",
     "name": "H2 V2X",
     "description": {
-        "en-us": "",
-        "zh-cn": ""
+        "en-us": "Adjust filament tension, configure Klipper and calibrate extrusion on the H2 V2X.",
+        "zh-cn": "H2 V2X 耗材夹紧力调节、Klipper 配置与挤出量校准指南。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/H2%20V2X.html",
-        "zh-cn": "https://global.bttwiki.com/zh/H2%20V2X.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/accessories-docs/extruder/h2-v2x/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/accessories-docs/extruder/h2-v2x/"
     }
 }

@@ -2,11 +2,11 @@
     "uuid": "n-extruder-nebula-standard-v1",
     "name": "Nebula",
     "description": {
-        "en-us": "",
-        "zh-cn": ""
+        "en-us": "Nebula wiring, Klipper setup, automatic filament loading and one-button unloading.",
+        "zh-cn": "Nebula 接线、Klipper 配置、自动进料与一键退料指南。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/Nebula.html",
-        "zh-cn": "https://global.bttwiki.com/zh/Nebula.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/accessories-docs/extruder/nebula/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/accessories-docs/extruder/nebula/"
     }
 }
