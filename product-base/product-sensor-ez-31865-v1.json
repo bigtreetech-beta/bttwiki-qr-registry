@@ -2,11 +2,11 @@
     "uuid": "n-sensor-ez-31865-v1",
     "name": "EZ31865",
     "description": {
-        "en-us": "EZ MAX31865  supports two-wire, three-wire, four-wire PT1000 and PT100 temperature sensors",
-        "zh-cn": "EZ MAX31865 支持两线、三线、四线 PT1000 和 PT100 温度传感器"
+        "en-us": "The EZ31865 V1.0 supports 2-wire, 3-wire, and 4-wire PT100 and PT1000 sensors. The mainboard reads the temperature over SPI.",
+        "zh-cn": "EZ31865 V1.0 支持 PT100 和 PT1000 温度传感器，可采用两线制、三线制或四线制接法。主板通过 SPI 读取温度。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/EZ31865.html",
-        "zh-cn": "https://global.bttwiki.com/zh/EZ31865.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/accessories-docs/ez-series/ez-31865/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/accessories-docs/ez-series/ez-31865/"
     }
 }
