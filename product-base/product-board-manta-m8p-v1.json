@@ -6,7 +6,7 @@
         "zh-cn": "M8P 只需将核心板插入即可运行Klipper固件，这大大简化了主板与树莓派之间的连接，并节省了大量空间。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/M8P.html",
+        "en-us": "https://neo.bttwiki.com/en/docs/board-docs/manta-series/manta-m8p-v1/",
         "zh-cn": "https://neo.bttwiki.com/zh/docs/board-docs/manta-series/manta-m8p-v1/"
     }
 }

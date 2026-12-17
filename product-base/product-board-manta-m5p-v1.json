@@ -6,7 +6,7 @@
         "zh-cn": "它可通过核心板运行Klipper，这极大减少了主板与树莓派之间的繁杂布线，同时显著节省了机箱内部空间。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/M5P.html",
+        "en-us": "https://neo.bttwiki.com/en/docs/board-docs/manta-series/manta-m5p/",
         "zh-cn": "https://neo.bttwiki.com/zh/docs/board-docs/manta-series/manta-m5p/"
     }
 }
