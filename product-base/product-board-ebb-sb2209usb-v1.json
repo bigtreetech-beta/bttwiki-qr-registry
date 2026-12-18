@@ -6,7 +6,7 @@
         "zh-cn": "BIGTREETECH EBB SB2209 USB V1.0 是一款为 Voron StealthBurner 设计的工具板。它通过双 XT30 屏蔽电缆实现稳定和高效的 USB 通信，操作简便。该工具板还配备了 TMC2209 驱动和 LIS2DW 加速度计。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/EBB%20SB2209%20USB.html",
-        "zh-cn": "https://global.bttwiki.com/zh/EBB%20SB2209%20USB.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/board-docs/ebb-series/ebb-sb2209-usb/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/board-docs/ebb-series/ebb-sb2209-usb/"
     }
 }

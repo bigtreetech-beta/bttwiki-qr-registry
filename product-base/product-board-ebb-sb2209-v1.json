@@ -6,7 +6,7 @@
         "zh-cn": "BIGTREETECH EBB SB2240/2209 CAN V1.0是专为Voron StealthBurner设计的工具板。它可通过USB或CAN总线进行通信，大幅简化布线工作。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/EBB%202240%202209%20CAN.html",
-        "zh-cn": "https://global.bttwiki.com/zh/EBB%202240%202209%20CAN.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/board-docs/ebb-series/ebb-sb2240-2209-can/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/board-docs/ebb-series/ebb-sb2240-2209-can/"
     }
 }

@@ -6,7 +6,7 @@
         "zh-cn": "全方位的电路保护机制显著降低了硬件损坏风险；配置信号增强电路，实现更稳定、更高效的 CAN 与 USB 通讯性能。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/EBB36_GEN2.html",
-        "zh-cn": "https://global.bttwiki.com/zh/EBB36_GEN2.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/board-docs/ebb-series/ebb-36-gen2/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/board-docs/ebb-series/ebb-36-gen2/"
     }
 }

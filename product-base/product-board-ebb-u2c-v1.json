@@ -6,7 +6,7 @@
         "zh-cn": "BIGTREETECH U2C是一款USB转CAN总线模块，可将树莓派的USB接口转换为CAN总线，并连接3D打印主板。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/U2C.html",
-        "zh-cn": "https://global.bttwiki.com/zh/U2C.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/board-docs/ebb-series/u2c/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/board-docs/ebb-series/u2c/"
     }
 }
