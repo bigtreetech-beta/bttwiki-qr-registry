@@ -6,7 +6,7 @@
         "zh-cn": "SKR 3 基础上更新的一块 32 位 3D 打印机主板，其既兼容 EZ 系列驱动模块，也兼容 TMC 系列的驱动模块。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/SKR%203%20EZ.html",
-        "zh-cn": "https://global.bttwiki.com/zh/SKR%203%20EZ.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/board-docs/skr-series/skr-3-ez/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/board-docs/skr-series/skr-3-ez/"
     }
 }
