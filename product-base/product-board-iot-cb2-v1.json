@@ -6,7 +6,7 @@
         "zh-cn": "BIGTREETECH CB2兼容树莓派CM4规格，采用两个100针高速板对板(BTB)连接器，可轻松快速连接外部扩展主板。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/CB2.html",
-        "zh-cn": "https://global.bttwiki.com/zh/CB2.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/board-docs/iot-series/iot-cb2/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/board-docs/iot-series/iot-cb2/"
     }
 }

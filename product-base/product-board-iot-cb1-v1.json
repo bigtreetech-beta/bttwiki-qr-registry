@@ -6,7 +6,7 @@
         "zh-cn": "BIGTREETECH CB1 旨在为树莓派CM4的严重短缺提供绝佳解决方案。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/CB1.html",
-        "zh-cn": "https://global.bttwiki.com/zh/CB1.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/board-docs/iot-series/iot-cb1/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/board-docs/iot-series/iot-cb1/"
     }
 }
