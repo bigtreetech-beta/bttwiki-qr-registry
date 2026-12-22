@@ -6,7 +6,7 @@
         "zh-cn": "KNOMI是一款专为运行Klipper的3D打印机设计的迷你圆形屏幕，为用户提供独特且个性化的打印机运行监控方式。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/KNOMI.html",
-        "zh-cn": "https://global.bttwiki.com/zh/KNOMI.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/board-docs/iot-series/iot-knomi/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/board-docs/iot-series/iot-knomi/"
     }
 }
