@@ -6,7 +6,7 @@
         "zh-cn": "BIGTREETECH Kraken V1.0是一款专为大型打印机设计的主板，采用32位架构。其内置高压大电流步进电机驱动器，大幅简化了主板与高压驱动器的连接流程，同时有效节省走线空间。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/Kraken.html",
-        "zh-cn": "https://global.bttwiki.com/zh/Kraken.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/board-docs/kraken-series/kraken/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/board-docs/kraken-series/kraken/"
     }
 }
