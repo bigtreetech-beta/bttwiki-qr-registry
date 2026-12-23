@@ -6,7 +6,7 @@
         "zh-cn": "BIQU Panda Breath 是用于 Bambu Lab 打印机的腔体加热器和过滤器。它使用 300W PTC 加热器加热腔体，有助于防止翘曲，增强工程材料（ABS、ASA、PC、PA......）的层粘合力，并改善所有长丝的第一层粘合力。"
     },
     "redirectUrl": {
-        "en-us": "https://global.bttwiki.com/Panda_Breath.html",
-        "zh-cn": "https://global.bttwiki.com/zh/Panda_Breath.html"
+        "en-us": "https://neo.bttwiki.com/en/docs/panda-series/module/panda-breath/",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/panda-series/module/panda-breath/"
     }
 }
