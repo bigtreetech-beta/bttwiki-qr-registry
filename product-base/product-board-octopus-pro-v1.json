@@ -2,8 +2,8 @@
     "uuid": "n-board-octopus-pro-v1",
     "name": "Octopus Pro",
     "description": {
-        "en-us": "BIGTREETECH Octopus Pro is a powerful, feature-rich 3D printer motherboard that supports up to eight 60 V stepper motor drivers.",
-        "zh-cn": "BIGTREETECH Octopus Pro 是一款功能强大且特性丰富的 3D 打印机主板，支持多达 8 个 60 V 步进电机驱动器。"
+        "en-us": "BIGTREETECH Octopus Pro is a feature-rich 3D printer motherboard that supports up to eight stepper motor drivers, with independent power source selection for each driver socket.",
+        "zh-cn": "BIGTREETECH Octopus Pro 是一款功能丰富的 3D 打印机主板，最多支持 8 个步进电机驱动器，各驱动插槽可独立选择供电电源。"
     },
     "redirectUrl": {
         "en-us": "https://neo.bttwiki.com/en/docs/board-docs/octopus-series/octopus-pro/",
