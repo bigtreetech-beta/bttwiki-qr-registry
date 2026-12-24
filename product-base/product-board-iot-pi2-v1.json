@@ -6,7 +6,7 @@
         "zh-cn": "BIGTREETECH Pi 2采用性能更强的四核A55-RK3566芯片组，具备丰富的接口功能，内置eMMC5.1存储器，支持板载2.4G/5G双频模式，WiFi传输速率可达433.3Mbps。"
     },
     "redirectUrl": {
-        "en-us": "https://neo.bttwiki.com/en/docs/board-docs/iot-series/iot-pi-2/",
-        "zh-cn": "https://neo.bttwiki.com/zh/docs/board-docs/iot-series/iot-pi-2/"
+        "en-us": "https://neo.bttwiki.com/en/docs/board-docs/iot-series/iot-pi-2/?board=standard",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/board-docs/iot-series/iot-pi-2/?board=standard"
     }
 }

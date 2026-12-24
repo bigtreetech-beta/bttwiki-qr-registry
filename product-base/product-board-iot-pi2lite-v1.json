@@ -6,7 +6,7 @@
         "zh-cn": "不带 eMMC 的 PI2 轻量版"
     },
     "redirectUrl": {
-        "en-us": "",
-        "zh-cn": ""
+        "en-us": "https://neo.bttwiki.com/en/docs/board-docs/iot-series/iot-pi-2/?board=lite",
+        "zh-cn": "https://neo.bttwiki.com/zh/docs/board-docs/iot-series/iot-pi-2/?board=lite"
     }
 }
