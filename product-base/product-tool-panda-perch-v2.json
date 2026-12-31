@@ -2,8 +2,8 @@
     "uuid": "n-tool-panda-perch-v2",
     "name": "Panda Perch V2",
     "description": {
-        "en-us": "PX series printers top extension storage for AMS tools and accessories",
-        "zh-cn": "PX系列打印机顶部拓展收纳AMS工具配件"
+        "en-us": "The Panda Perch V2 storage rack mounts on top of Bambu Lab P1 and X1 series printers and the X2D. It supports both AMS and AMS 2 Pro.",
+        "zh-cn": "Panda Perch V2 是适用于拓竹 P1 系列、X1 系列和 X2D 的顶部收纳架，支持 AMS 和 AMS 2 Pro。"
     },
     "redirectUrl": {
         "en-us": "https://neo.bttwiki.com/en/docs/panda-series/module/panda-perch/",

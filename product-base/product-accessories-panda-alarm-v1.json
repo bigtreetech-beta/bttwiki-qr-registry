@@ -2,8 +2,8 @@
     "uuid": "n-accessories-panda-alarm-v1",
     "name": "Panda Alarm",
     "description": {
-        "en-us": "Panda Alarm is a wireless monitoring system that synchronizes your 3D printing farm.",
-        "zh-cn": "Panda Alarm 是一款无线监控系统，可同步管理您的3D打印农场。"
+        "en-us": "Panda Alarm uses RGB lights and customizable sounds to signal print completion, print failure, or filament runout on Bambu Lab P1P and P1S printers.",
+        "zh-cn": "Panda Alarm 适用于拓竹 P1P 和 P1S。打印完成、打印失败或耗材耗尽时，可通过 RGB 灯光和自定义提示音提醒您。"
     },
     "redirectUrl": {
         "en-us": "https://neo.bttwiki.com/en/docs/panda-series/module/panda-alarm/",

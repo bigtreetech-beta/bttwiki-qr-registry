@@ -1,9 +1,9 @@
 {
     "uuid": "n-board-iot-pi2lite-v1",
-    "name": "Pi2 Lite",
+    "name": "Pi 2 Lite",
     "description": {
-        "en-us": "PI2 without EMMC, lite version ",
-        "zh-cn": "不带 eMMC 的 PI2 轻量版"
+        "en-us": "Pi 2 Lite is the version of Pi 2 without onboard eMMC storage.",
+        "zh-cn": "Pi 2 Lite 是 Pi 2 的轻量版，不带板载 eMMC 存储。"
     },
     "redirectUrl": {
         "en-us": "https://neo.bttwiki.com/en/docs/board-docs/iot-series/iot-pi-2/?board=lite",

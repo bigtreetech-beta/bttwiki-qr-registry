@@ -2,8 +2,8 @@
     "uuid": "n-board-iot-knomi-v2",
     "name": "KNOMI 2",
     "description": {
-        "en-us": "KNOMI is a mini round screen designed specifically for Klipper running 3D printers, offering users a unique and personalized way to monitor their printer's operation.",
-        "zh-cn": "KNOMI是一款专为运行Klipper的3D打印机设计的迷你圆形屏幕，为用户提供独特且个性化的打印机运行监控方式。"
+        "en-us": "KNOMI 2 is a round touchscreen for Klipper printers. Use it to check print progress, adjust nozzle and bed temperatures, and start bed leveling.",
+        "zh-cn": "KNOMI 2 是适用于 Klipper 打印机的圆形触摸屏，可查看打印进度、调整喷嘴和热床温度，并启动热床调平。"
     },
     "redirectUrl": {
         "en-us": "https://neo.bttwiki.com/en/docs/board-docs/iot-series/iot-knomi-2/",

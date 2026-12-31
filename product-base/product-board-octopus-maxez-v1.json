@@ -1,9 +1,9 @@
 {
     "uuid": "n-board-octopus-maxez-v1",
-    "name": "Octopus MAXEZ",
+    "name": "Octopus Max EZ",
     "description": {
-        "en-us": "Octopus MAX EZ, a 32 bit motherboard, is an upgraded version of Octopus Pro",
-        "zh-cn": "Octopus MAX EZ是一款32位主板，是Octopus Pro的升级版本。"
+        "en-us": "Octopus Max EZ is a 32-bit motherboard and an upgraded version of Octopus Pro.",
+        "zh-cn": "Octopus Max EZ 是一款 32 位主板，是 Octopus Pro 的升级版。"
     },
     "redirectUrl": {
         "en-us": "https://neo.bttwiki.com/en/docs/board-docs/octopus-series/max-ez/",

@@ -1,9 +1,9 @@
 {
     "uuid": "n-board-ebb-sb2209-v1",
-    "name": "EBB 2240/2209 CAN",
+    "name": "EBB SB2240/2209 CAN",
     "description": {
-        "en-us": "BIGTREETECH EBB SB2240/2209 CAN V1.0 is tool board design for Voron StealthBurner. It can communicate via USB or CAN, greatly simplifying wiring",
-        "zh-cn": "BIGTREETECH EBB SB2240/2209 CAN V1.0是专为Voron StealthBurner设计的工具板。它可通过USB或CAN总线进行通信，大幅简化布线工作。"
+        "en-us": "The BIGTREETECH EBB SB2240/2209 CAN V1.0 is a toolboard for the Voron StealthBurner. It simplifies wiring by communicating over USB or CAN.",
+        "zh-cn": "BIGTREETECH EBB SB2240/2209 CAN V1.0 是专为 Voron StealthBurner 设计的工具板，可通过 USB 或 CAN 通信，简化布线。"
     },
     "redirectUrl": {
         "en-us": "https://neo.bttwiki.com/en/docs/board-docs/ebb-series/ebb-sb2240-2209-can/",
